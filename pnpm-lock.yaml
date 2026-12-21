@@ -44,16 +44,16 @@ importers:
         version: 4.3.3
       '@vitejs/plugin-vue':
         specifier: ^5.2.3
-        version: 5.2.4(vite@6.3.5(terser@5.39.2))(vue@3.5.13)
+        version: 5.2.4(vite@6.3.5(terser@5.51.3))(vue@3.5.13)
       terser:
-        specifier: ^5.39.2
-        version: 5.39.2
+        specifier: ^5.51.3
+        version: 5.51.3
       unplugin-vue-components:
         specifier: ^28.5.0
-        version: 28.5.0(@babel/parser@7.27.2)(vue@3.5.13)
+        version: 28.5.0(@babel/parser@7.27.2)(supports-color@7.2.0)(vue@3.5.13)
       vite:
         specifier: ^6.3.5
-        version: 6.3.5(terser@5.39.2)
+        version: 6.3.5(terser@5.51.3)
 
 packages:
 
@@ -452,6 +452,11 @@ packages:
 
   acorn@8.14.1:
     resolution: {integrity: sha512-OvQ/2pUDKmgfCg++xsTX1wGxfTaszcHVcTctW4UJB4hibJx2HXxxO5UmVgyjMa+ZDsiaf5wWLXYpRWMmBI0QHg==}
+    engines: {node: '>=0.4.0'}
+    hasBin: true
+
+  acorn@8.19.2:
+    resolution: {integrity: sha512-UlXz1bm+5jr58+6wbIbp2doUeFW8j+aQzLQjdP5o3jymYJ4GzQcYgqEKrMXG+4GSaQ3UB6pF6TmtxQwLmLq6gA==}
     engines: {node: '>=0.4.0'}
     hasBin: true
 
@@ -971,8 +976,8 @@ packages:
     resolution: {integrity: sha512-qpCAvRl9stuOHveKsn7HncJRvv501qIacKzQlO/+Lwxc9+0q2wLyv4Dfvt80/DPn2pqOBsJdDiogXGR9+OvwRw==}
     engines: {node: '>=8'}
 
-  terser@5.39.2:
-    resolution: {integrity: sha512-yEPUmWve+VA78bI71BW70Dh0TuV4HHd+I5SHOAfS1+QBOmvmCiiffgjR8ryyEd3KIfvPGFqoADt8LdQ6XpXIvg==}
+  terser@5.51.3:
+    resolution: {integrity: sha512-j5jPZZ6Sz0Eg2unusKhdRzUhUlHXJ3Bw2AkIXyJ6AqajWwihUlZOdJS+KSnZzmtVk6mFGdm3hHg0+M2sgyEz5Q==}
     engines: {node: '>=10'}
     hasBin: true
 
@@ -1307,9 +1312,9 @@ snapshots:
 
   '@types/validator@13.15.0': {}
 
-  '@vitejs/plugin-vue@5.2.4(vite@6.3.5(terser@5.39.2))(vue@3.5.13)':
+  '@vitejs/plugin-vue@5.2.4(vite@6.3.5(terser@5.51.3))(vue@3.5.13)':
     dependencies:
-      vite: 6.3.5(terser@5.39.2)
+      vite: 6.3.5(terser@5.51.3)
       vue: 3.5.13
 
   '@vue/compiler-core@3.5.13':
@@ -1385,6 +1390,8 @@ snapshots:
   '@vue/shared@3.5.13': {}
 
   acorn@8.14.1: {}
+
+  acorn@8.19.2: {}
 
   acorn@8.8.2: {}
 
@@ -1505,9 +1512,11 @@ snapshots:
 
   csstype@3.1.3: {}
 
-  debug@4.4.1:
+  debug@4.4.1(supports-color@7.2.0):
     dependencies:
       ms: 2.1.3
+    optionalDependencies:
+      supports-color: 7.2.0
 
   deep-is@0.1.4: {}
 
@@ -1934,10 +1943,10 @@ snapshots:
     dependencies:
       has-flag: 4.0.0
 
-  terser@5.39.2:
+  terser@5.51.3:
     dependencies:
       '@jridgewell/source-map': 0.3.6
-      acorn: 8.14.1
+      acorn: 8.19.2
       commander: 2.20.3
       source-map-support: 0.5.21
 
@@ -1963,10 +1972,10 @@ snapshots:
       pathe: 2.0.3
       picomatch: 4.0.2
 
-  unplugin-vue-components@28.5.0(@babel/parser@7.27.2)(vue@3.5.13):
+  unplugin-vue-components@28.5.0(@babel/parser@7.27.2)(supports-color@7.2.0)(vue@3.5.13):
     dependencies:
       chokidar: 3.6.0
-      debug: 4.4.1
+      debug: 4.4.1(supports-color@7.2.0)
       local-pkg: 1.1.1
       magic-string: 0.30.17
       mlly: 1.7.4
@@ -1999,7 +2008,7 @@ snapshots:
     dependencies:
       javascript-obfuscator: 4.1.1
 
-  vite@6.3.5(terser@5.39.2):
+  vite@6.3.5(terser@5.51.3):
     dependencies:
       esbuild: 0.25.4
       fdir: 6.4.4(picomatch@4.0.2)
@@ -2009,7 +2018,7 @@ snapshots:
       tinyglobby: 0.2.13
     optionalDependencies:
       fsevents: 2.3.3
-      terser: 5.39.2
+      terser: 5.51.3
 
   vue@3.5.13:
     dependencies:
